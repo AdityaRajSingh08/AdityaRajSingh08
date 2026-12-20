@@ -47,8 +47,6 @@ const aditya = {
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AdityaRajSingh08/EvalBench">📏 EvalBench</a></h3>
       <p>Full-stack LLM evaluation & benchmarking app. Runs test suites against Gemini in the background, scores every answer with rule-based checks, and <b>compares prompt versions side by side</b> in a React dashboard with live run status. 67 tests, 99% backend coverage.</p>
-      <a href="https://github.com/AdityaRajSingh08/EvalBench"><img src="https://raw.githubusercontent.com/AdityaRajSingh08/EvalBench/main/docs/compare.png" alt="EvalBench comparing two prompt versions" width="100%" /></a>
-      <br/>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
@@ -90,6 +88,11 @@ const aditya = {
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <a href="https://github.com/AdityaRajSingh08/EvalBench"><img src="https://raw.githubusercontent.com/AdityaRajSingh08/EvalBench/main/docs/compare.png" alt="EvalBench web UI comparing two prompt versions" width="85%" /></a>
+  <br/><sub><b>EvalBench</b>: comparing two prompt versions case by case</sub>
+</p>
 
 ## 🧰 Tech stack
 
