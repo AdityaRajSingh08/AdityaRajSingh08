@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/AdityaRajSingh08">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Aditya+%F0%9F%91%8B;I+build+scalable+backends+%26+REST+APIs;MERN+%E2%80%A2+FastAPI+%E2%80%A2+Docker+%E2%80%A2+AWS;Exploring+explainable+ML+%26+AI+dev+tools;Open+to+SWE+roles+%26+internships+%F0%9F%9A%80" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=620&lines=Hi+there%2C+I'm+Aditya+%F0%9F%91%8B;I+build+scalable+backends+%26+REST+APIs;MERN+%E2%80%A2+FastAPI+%E2%80%A2+Docker+%E2%80%A2+AWS;Building+LLM+evals+%26+AI+dev+tools;Open+to+SWE+roles+%26+internships+%F0%9F%9A%80" alt="Typing intro" />
   </a>
 </p>
 
@@ -25,7 +25,7 @@
 const aditya = {
   education:  "B.Tech CSE @ Lovely Professional University",
   focus:      ["Backend systems", "Cloud architecture", "Full-stack products"],
-  exploring:  ["Explainable ML", "AI developer tools"],
+  exploring:  ["LLM evals", "Explainable ML", "AI developer tools"],
   stack:      ["MERN", "TypeScript", "FastAPI", "Docker", "AWS"],
   openTo:     "SWE roles & internships",
 };
@@ -45,6 +45,18 @@ const aditya = {
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
     </td>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/AdityaRajSingh08/EvalBench">📏 EvalBench</a></h3>
+      <p>LLM evaluation & benchmarking API. Runs test suites against Gemini in the background, scores every answer with rule-based checks, and <b>compares prompt versions side by side</b>. 50 tests, 99% coverage.</p>
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+      <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" />
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/AdityaRajSingh08/devflow-ai">⚡ DevFlow AI</a></h3>
       <p>Engineering-productivity platform: AI pull-request reviews, test-suite generation, CI failure diagnosis, service scaffolding and a CLI.</p>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
@@ -53,8 +65,6 @@ const aditya = {
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
       <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/AdityaRajSingh08/PEP_PROJECT">🧠 AI Code Explainer</a></h3>
       <p>Line-by-line code explanations, complexity analysis and optimisation suggestions, with auth, saved history and an analytics dashboard.</p>
@@ -63,7 +73,9 @@ const aditya = {
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/AdityaRajSingh08/Video-Streaming-Backend-Service">🎬 Video Streaming Backend</a></h3>
       <p>YouTube-style backend: JWT access and refresh tokens, Cloudinary uploads, and MongoDB models for videos and subscriptions.</p>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
